@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1" >
+    <title>Home | Prana &amp; Flow Yoga Studio</title>
+    <meta
+      name="description"
+      content="Explore beginner-friendly yoga, compare class times and plan a first visit to Prana &amp; Flow."
+    >
+    <link rel="stylesheet" href="css/style.min.css" >
+    <script src="js/site.js" defer></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to main content</a>
+    <!-- Studio identity and main navigation -->
+    <header class="wrap">
+      <a class="logo" href="index.html">
+        <span class="brand">Prana &amp; Flow</span>
+        <small>Yoga Studio</small>
+      </a>
+      <button type="button" id="menu" aria-controls="primary" aria-expanded="false" hidden>
+        <span aria-hidden="true">☰</span>
+        Menu
+      </button>
+      <nav aria-label="Main" id="primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="classes.html">Classes &amp; Schedule</a></li>
+          <li><a href="pricing.html">Pricing &amp; Passes</a></li>
+          <li><a href="instructors.html">Instructors &amp; Studio</a></li>
+          <li><a href="online.html">Online Studio</a></li>
+          <li>
+            <details>
+              <summary>More</summary>
+              <ul>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="events.html">Events &amp; Workshops</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
+      <a class="support" href="contact.html">Support &amp; contact</a>
+    </header>
+    <main class="wrap" id="main">
+      <!-- Welcome -->
+      <section class="hero">
+        <div>
+          <p class="label">A little space. A new beginning.</p>
+          <h1>
+            Room to breathe.
+            <br >
+            Room to be you.
+          </h1>
+          <p class="intro">
+            Welcoming yoga, thoughtful guidance, and a practice that fits your life. Start exactly where
+            you are.
+          </p>
+          <div class="actions">
+            <a class="button" href="classes.html">Find your class</a>
+            <a href="faq.html#first">New to yoga? Start here</a>
+          </div>
+          <small>Beginner-friendly classes · No experience needed</small>
+        </div>
+        <figure>
+          <img
+            src="images/studio.jpg"
+            width="1536"
+            height="1024"
+            alt="Two students sitting on yoga mats and smiling at each other in a sunlit studio"
+          >
+          <figcaption>Calm at the core. Joy in the details.</figcaption>
+        </figure>
+      </section>
+      <!-- Sample schedule -->
+      <section class="preview">
+        <p class="label">Your next moment of calm</p>
+        <h2>Find a class for your day.</h2>
+        <p>
+          <b id="today">Daily classes</b>
+          · All times Pacific
+        </p>
+        <article class="session" data-style="0">
+          <div>
+            <strong>9:00 AM</strong>
+            <span>45 min</span>
+          </div>
+          <div>
+            <h3>Gentle Flow</h3>
+            <span>Beginner friendly · Slow pace · Unheated</span>
+          </div>
+          <div>
+            With Maya Chen
+            <span>$20 drop-in · 6 spaces</span>
+          </div>
+          <a class="button" href="contact.html?class=0" aria-label="Book class for Gentle Flow">
+            Book class
+          </a>
+        </article>
+        <article class="session" data-style="1">
+          <div>
+            <strong>12:00 PM</strong>
+            <span>60 min</span>
+          </div>
+          <div>
+            <h3>Mindful Flow</h3>
+            <span>All levels · Steady pace · Unheated</span>
+          </div>
+          <div>
+            With Jordan Lee
+            <span>$20 drop-in · 4 spaces</span>
+          </div>
+          <a class="button" href="contact.html?class=1" aria-label="Book class for Mindful Flow">
+            Book class
+          </a>
+        </article>
+        <a class="full" href="classes.html">View full schedule</a>
+      </section>
+      <!-- Class comparison -->
+      <section>
+        <h2>A practice for every pace.</h2>
+        <p>Explore the feeling you want to take into the rest of your day.</p>
+        <div class="grid">
+          <article class="card">
+            <div class="tag">Start here</div>
+            <h3>Gentle Flow</h3>
+            <p>Build confidence with slower movement, clear cues, and space to pause.</p>
+            <a href="classes.html?style=0#schedule">Explore Gentle Flow</a>
+          </article>
+          <article class="card">
+            <div class="tag">Move with intention</div>
+            <h3>Mindful Flow</h3>
+            <p>Connect breath and movement in a steady, balanced practice.</p>
+            <a href="classes.html?style=1#schedule">Explore Mindful Flow</a>
+          </article>
+          <article class="card">
+            <div class="tag">Take it slow</div>
+            <h3>Restore &amp; Reset</h3>
+            <p>Settle into supported shapes and a quieter pace at the end of your day.</p>
+            <a href="classes.html?style=2#schedule">Explore Restore &amp; Reset</a>
+          </article>
+        </div>
+      </section>
+      <section class="welcome">
+        <div>
+          <p class="label">Your first visit</p>
+          <h2>
+            A warm welcome.
+            <br >
+            <span>A simple first step.</span>
+          </h2>
+        </div>
+        <div>
+          <p>
+            Choose a beginner-friendly class, arrive 15 minutes early, and bring water. Comfortable
+            clothes are all you need to get started.
+          </p>
+          <a class="button" href="faq.html#first">Plan your first visit</a>
+        </div>
+      </section>
+      <section>
+        <h2>There is more to explore.</h2>
+        <p>Workshops, community events, retreats, teacher training, and corporate sessions.</p>
+        <a href="events.html">Explore classes &amp; experiences</a>
+      </section>
+    </main>
+    <!-- Studio links and policies -->
+    <footer>
+      <div class="wrap">
+        <div class="foot">
+          <div>
+            <span class="brand">Prana &amp; Flow</span>
+            <p>Make room for yourself.</p>
+          </div>
+          <ul>
+            <li><a href="classes.html">Classes &amp; Schedule</a></li>
+            <li><a href="pricing.html">Pricing &amp; Passes</a></li>
+            <li><a href="instructors.html">Instructors &amp; Studio</a></li>
+          </ul>
+          <ul>
+            <li><a href="online.html">Online Studio</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="legal">
+          <small>© 2026 Prana &amp; Flow · Student project</small>
+          <div>
+            <a href="faq.html#cancel">Cancellation policy</a>
+            <a href="faq.html#privacy">Privacy</a>
+            <a href="faq.html#access">Accessibility</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
