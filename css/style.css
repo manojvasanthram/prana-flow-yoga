@@ -88,6 +88,8 @@ aside h2,
 legend {
   font-size: clamp(1.3rem, 2vw, 1.8rem);
 }
+
+h4 {font-size: clamp(1.125rem, 1vw + 0.9rem, 1.375rem);}
 p {
   margin: 0 0 1.25rem;
 }
@@ -676,5 +678,143 @@ input:required:invalid:not(:focus) {
   }
   .hero h1 {
     font-size: 9.65vw;
+  }
+}
+
+/* //// Raquel's pages ////
+   1) About Us
+   2) Studio & Instructors
+   3) Contact Us
+ * /
+ 
+
+/* //// 1. About us page //// */
+.double {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem; 
+  margin: 2rem auto;       
+  padding: 1rem;
+}
+
+.benefits {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.icon {
+  font-size: 1.5rem;
+  background-color: #edf2f7;
+  padding: 0.6rem;
+  border-radius: 50%;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.block h3 {
+  margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+  .double {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* //// 2. Studio & instructors //// */
+.gallery {
+  background: var(--paper);
+  color: var(--forest);
+  border-radius: var(--radius);
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 15px;
+}
+
+.photo figure {
+  margin: 10px;
+  padding: 10px 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.photo h3 {
+  padding-top: 10px;
+}
+
+.photo p {
+  color: var(--forest);
+}
+
+@media (max-width: 43.99rem) {
+  .list {
+    display: block;
+  }
+}
+
+
+/* //// 3. Contact page //// */
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.checkbox {
+  display: flex;
+  align-items: center;
+  margin: 10px 0 10px 0;
+  gap: 8px;
+  font-family: sans-serif;
+}
+
+
+@media (max-width: 600px) {
+  .row {
+    flex-direction: column;
   }
 }
