@@ -41,3 +41,11 @@ function showDay(day) {
 }
 if (dateLabel) showDay(today);
 
+/* Contact Form page */
+/* Can't get it to work...still trying to figure it out */
+
+$(document).ready(function(){
+  $('.button').click(function(){
+    alert('Thank you for your submission! We will reach out shortly.');
+  });
+});
